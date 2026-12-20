@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.2.9",
-    "versionCode": 13,
-    "url": "https://github.com/Matheus7116/PlayerView/releases/download/android-v1.2.9/PlayerView-Android-1.2.9.apk",
-    "sha256": "d2691bd4515cd536562283ecc53c5db3f1017f6eae81086236c4f2381571149c",
-    "notes": "Elencos atualizados do novo EDIT00000000 (21.757 jogadores) e aba Times ordenada do maior OVR médio para o menor."
+    "version": "1.2.10",
+    "versionCode": 14,
+    "url": "https://github.com/Matheus7116/PlayerView/releases/download/android-v1.2.10/PlayerView-Android-1.2.10.apk",
+    "sha256": "99a93bceb744eaa59e738ed7d7fcd6646da505ec2fd0694364144dafbceed042",
+    "notes": "Elencos atualizados com o novo EDIT00000000 (21.758 jogadores): transferências e trocas da liga aplicadas."
   },
   "windows": {
-    "version": "0.3.19",
-    "url": "https://github.com/Matheus7116/PlayerView/releases/download/windows-v0.3.19/PlayerView-Setup-x64-0.3.19.exe",
-    "sha256": "5e567be60dc0563caa0f669c3e0a07dafb4cef2eff37a2f9bf47ab3594ec2349",
-    "notes": "Elencos atualizados do novo EDIT00000000 (21.757 jogadores) e aba Times ordenada do maior OVR médio para o menor."
+    "version": "0.3.20",
+    "url": "https://github.com/Matheus7116/PlayerView/releases/download/windows-v0.3.20/PlayerView-Setup-x64-0.3.20.exe",
+    "sha256": "2ef8af17335b855a5245b7d6c287e23f2deb3d118a8aee4e1590ffc6e01d0606",
+    "notes": "Elencos atualizados com o novo EDIT00000000 (21.758 jogadores): transferências e trocas da liga aplicadas."
   }
 }
